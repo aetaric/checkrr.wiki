@@ -20,7 +20,7 @@ checkrr operates on files in a read-only context. If it determines that a file s
 
 **If you do not want checkrr to take action, do not enable arr services.**
 
-You can run checkrr in a "dry-run" mode be setting all arr services to false and performing a run to see what files it detects as bad prior to letting it loose with your library and with access to *arr.
+You can run checkrr in a "dry-run" mode by setting all arr services to false and performing a run to see what files it detects as bad prior to letting it loose with your library and with access to *arr.
 
 
 # `lang`
