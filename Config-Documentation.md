@@ -147,13 +147,13 @@ Each logger entry supports:
 * `formatter`: `default` or `json`
 
 
-## `logs.stdout`
+## `stdout options`
 
 * `out`: must be `stdout`
 * `formatter`: `default` or `json`
 
 
-## `logs file`
+## `file options`
 
 * `out`: must be `file`
 * `path`: file path to write logs
